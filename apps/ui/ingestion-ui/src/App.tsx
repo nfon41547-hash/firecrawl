@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import FirecrawlComponent from "./components/ingestion";
 import FirecrawlComponentV1 from "./components/ingestionV1";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
@@ -30,6 +31,7 @@ function App() {
       ) : (
         <FirecrawlComponent />
       )}
+      <SpeedInsights />
     </>
   );
 }
