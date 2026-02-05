@@ -3,6 +3,7 @@ import FirecrawlComponent from "./components/ingestion";
 import FirecrawlComponentV1 from "./components/ingestionV1";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Label } from "@/components/ui/label";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 function App() {
   const [selectedComponent, setSelectedComponent] = useState<"v0" | "v1">("v1");
@@ -30,6 +31,7 @@ function App() {
       ) : (
         <FirecrawlComponent />
       )}
+      <SpeedInsights />
     </>
   );
 }
